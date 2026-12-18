@@ -4,7 +4,7 @@ Repository containing the design concepts, structure prototypes, and commercial 
 
 ---
 
-## 🎨 Original Brand Color Palette
+## Original Brand Color Palette
 
 * **Lime Yellow:** `#DCE747` (Vibrant accent, high-energy glow, primary action buttons)
 * **Turquoise Blue:** `#60C8D4` (Interactive elements, category badges, soft ambient glows)
@@ -13,7 +13,7 @@ Repository containing the design concepts, structure prototypes, and commercial 
 
 ---
 
-## 🖥️ Interactive Previews (`index.html`)
+## Interactive Previews (`index.html`)
 
 The interactive `index.html` file includes a top switcher allowing one-click comparison between six design directions:
 
@@ -33,16 +33,3 @@ The interactive `index.html` file includes a top switcher allowing one-click com
    * **Founder & Leadership Spotlight:** Highlighting Dr. Masuda Yasmin's educational vision and the director team.
 
 ---
-
-## 📄 Commercial Quotation Summary
-
-* **Project Total:** ₹15,000 INR
-  * **Design & Frontend Development:** ₹7,000
-  * **Backend Development & Form Routing:** ₹4,000
-  * **Testing & Quality Assurance:** ₹2,000
-  * **Hosting Setup & Deployment:** ₹2,000
-  * **Post-Launch Maintenance (2 Months):** Included (₹0)
-* **Payment Terms:** 50% Advance (₹7,500) upon commencement | 50% Final (₹7,500) upon deployment & go-live.
-* Documents included:
-  * [`Blooming_Era_Preschools_Website_Quotation.pdf`](./Blooming_Era_Preschools_Website_Quotation.pdf)
-  * [`Blooming_Era_Preschools_Website_Quotation.docx`](./Blooming_Era_Preschools_Website_Quotation.docx)
